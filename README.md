@@ -1,23 +1,23 @@
-# TODO rest of README...
+# 🃏 PokerserSolver
 
-WIP project
+![Status](https://img.shields.io/badge/Status-Archived-lightgrey?style=for-the-badge)
+![Organization](https://img.shields.io/badge/SDSU-AI_Club-A6192E?style=for-the-badge)
+![Term](https://img.shields.io/badge/Term-Fall_2026-informational?style=for-the-badge)
 
-We will share links in this docs together [This google docs](https://docs.google.com/document/d/1LwTZ98RWolXHxrOZ_rUOLA3m9VW6fa9ycNq79OCmUDo/edit?usp=sharing)
+> **Archive Notice:** This repository is preserved **read-only** for historical reference and is no longer actively maintained.
 
-This is a forum post with people, doing this type of project: 
-https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/coding-your-own-solver-1734638/
+---
 
-#### License
+## Overview
 
-<sup>
-Licensed under either of <a href="LICENSE-APACHE">Apache License, Version
-2.0</a> or <a href="LICENSE-MIT">MIT license</a> at your option.
-</sup>
+This workspace houses the initial **SDSU AI Club (Fall 2026)** prototype, featuring:
+* Early **Kuhn Poker** game tree prototype, and a early floating point neural network with gradient descent.
+* Initial **Java GUI** scaffolding
 
-<br>
+---
 
-<sub>
-Unless you explicitly state otherwise, any contribution intentionally submitted
-for inclusion in this crate by you, as defined in the Apache-2.0 license, shall
-be dual licensed as above, without any additional terms or conditions.
-</sub>
+## Active Project & Full Texas Hold'em Engine
+
+All active final development including the full **Texas Hold'em AI engine**, **branchless bitwise hand evaluator**, **training pipeline**, and **terminal UI** has migrated to a dedicated standalone repository:
+
+👉 **[Explore the Active Repository: Texas-Holdem-Up-Poker-Bitwise-AI](https://github.com/had2020/Texas-Holdem-Up-Poker-Bitwise-AI)**
